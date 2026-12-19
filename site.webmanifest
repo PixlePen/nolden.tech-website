@@ -1,0 +1,13 @@
+{
+  "name": "Nolden.Tech",
+  "short_name": "Nolden.Tech",
+  "description": "Dennis Nolden – Systemintegration, IT Operations und technische Wissensdatenbank.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#06100c",
+  "theme_color": "#06100c",
+  "icons": [
+    {"src":"/assets/icons/icon-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"/assets/icons/icon-512.png","sizes":"512x512","type":"image/png"}
+  ]
+}

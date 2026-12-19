@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dennis Nolden | Fachinformatiker Systemintegration & IT Operations</title>
+  <meta name="description" content="Dennis Nolden – Fachinformatiker für Systemintegration. Projekte und Wissen rund um Linux, Proxmox, Netzwerke, Monitoring, Selfhosting, Automatisierung und IT Operations.">
+  <meta name="author" content="Dennis Nolden">
+  <meta name="theme-color" content="#06100c">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://nolden.tech/">
+  <link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="Nolden.Tech">
+  <meta property="og:title" content="Dennis Nolden | Systemintegration & IT Operations">
+  <meta property="og:description" content="Praxisnahes IT-Portfolio: Linux, Proxmox, Netzwerk, Monitoring, Backup, Selfhosting und Automatisierung.">
+  <meta property="og:url" content="https://nolden.tech/">
+  <meta property="og:image" content="https://nolden.tech/assets/og/nolden-tech-og.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Nolden.Tech – Dennis Nolden, Systemintegration und IT Operations">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://nolden.tech/#website",
+        "url": "https://nolden.tech/",
+        "name": "Nolden.Tech",
+        "inLanguage": "de-DE"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://nolden.tech/#dennis-nolden",
+        "name": "Dennis Nolden",
+        "url": "https://nolden.tech/",
+        "jobTitle": "Fachinformatiker für Systemintegration",
+        "sameAs": [
+          "https://www.linkedin.com/in/dennis-nolden/",
+          "https://github.com/PixlePen"
+        ],
+        "knowsAbout": ["Linux", "Proxmox VE", "Netzwerke", "Monitoring", "Backup", "Selfhosting", "Automatisierung"]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Zum Inhalt springen</a>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <canvas id="matrix" aria-hidden="true"></canvas>
+  <div class="scanline" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Nolden.Tech Startseite">
+      <span class="brand-mark"><img src="assets/img/branding.webp" width="48" height="48" alt=""></span>
+      <span><strong>Nolden.Tech</strong><small>bauen · testen · verstehen · verbessern</small></span>
+    </a>
+    <nav aria-label="Hauptnavigation">
+      <a href="#profil">Profil</a>
+      <a href="#projects">Projekte</a>
+      <a href="#skills">Skills</a>
+      <a href="#knowledge">Wissen</a>
+      <a href="#timeline">Werdegang</a>
+      <a href="blog/index.html">Blog</a>
+      <a href="#contact">Kontakt</a>
+    </nav>
+    <button class="motion-toggle" type="button" aria-pressed="false">Animationen: An</button>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero section">
+      <div class="hero-grid">
+        <div class="hero-copy" data-reveal>
+          <img class="hero-logo" src="assets/img/branding.webp" width="800" height="800" alt="Nolden.Tech Logo">
+          <p class="eyebrow">Fachinformatiker Systemintegration · IT Operations · Automatisierung</p>
+          <h1>IT bauen, verstehen und zuverlässig betreiben.</h1>
+          <p class="lead">Ich bin Dennis Nolden. Mein Schwerpunkt liegt auf Linux, Virtualisierung, Netzwerken, Monitoring, Backups und nachvollziehbarer Fehleranalyse. Nolden.Tech ist mein Ort für Projekte, technische Notizen und Werkzeuge aus der Praxis.</p>
+          <div class="cta-row">
+            <a class="btn primary magnetic" href="#projects">Projekte ansehen</a>
+            <a class="btn ghost magnetic" href="#knowledge">Wissensdatenbank öffnen</a>
+            <a class="btn ghost magnetic" href="mailto:info@nolden.tech">Kontakt aufnehmen</a>
+          </div>
+          <div class="signal-strip" aria-label="Technologieschwerpunkte">
+            <span>Proxmox VE</span><span>Linux</span><span>Netzwerk</span><span>DNS</span><span>Monitoring</span><span>Backup</span><span>PowerShell</span><span>Dokumentation</span>
+          </div>
+        </div>
+
+        <aside class="command-card tilt" data-reveal aria-label="Kurzprofil">
+          <div class="terminal-bar" aria-hidden="true"><span></span><span></span><span></span><strong>profile.sh</strong></div>
+          <pre id="typed-terminal" aria-live="off">$ init dennis.nolden
+&gt; lade Profil...</pre>
+          <div class="status-grid">
+            <div><b>Fokus</b><span>IT Operations & Systemintegration</span></div>
+            <div><b>Arbeitsweise</b><span>analysieren, testen, dokumentieren</span></div>
+            <div><b>Praxis</b><span>Homelab, Services, Monitoring, Backups</span></div>
+            <div><b>Ziel</b><span>stabile, sichere und erklärbare Systeme</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="profil" class="section profile-section">
+      <div class="profile-copy" data-reveal>
+        <p class="eyebrow">Profil</p>
+        <h2>Systemintegration heißt für mich: Zusammenhänge verstehen.</h2>
+        <p>Mich interessieren nicht nur einzelne Oberflächen oder Befehle, sondern die Abhängigkeiten dahinter: Wie greifen Netzwerk, DNS, Dienste, Rechte, Storage, Monitoring und Backup ineinander? Genau dafür nutze ich mein Homelab als Lern-, Test- und Betriebsumgebung.</p>
+        <p>Bei Fehlern arbeite ich von Symptomen zu überprüfbaren Hypothesen. Änderungen sollen nachvollziehbar, möglichst reversibel und dokumentiert sein. Automatisierung setze ich dort ein, wo sie Routine reduziert, ohne die Kontrolle aus der Hand zu geben.</p>
+        <div class="profile-facts" aria-label="Kurzfakten">
+          <span><b>Abschluss</b>Fachinformatiker Systemintegration · 2026</span>
+          <span><b>Schwerpunkte</b>Support · Infrastruktur · Automatisierung</span>
+          <span><b>Arbeitsstil</b>praxisnah · strukturiert · dokumentationsstark</span>
+        </div>
+      </div>
+      <figure class="profile-photo" data-reveal>
+        <img src="assets/portrait.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Dennis Nolden vor einem Serverschrank">
+        <figcaption>Praxis statt Buzzwords: Systeme aufbauen, Fehler nachvollziehen und Wissen dokumentieren.</figcaption>
+      </figure>
+    </section>
+
+    <section id="proof" class="section">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Arbeitsweise</p>
+        <h2>Woran ich gute Administration messe.</h2>
+      </div>
+      <div class="proof-grid">
+        <article class="proof-card"><span aria-hidden="true">01</span><h3>Erst messen, dann ändern</h3><p>Logs, Statusausgaben und reproduzierbare Tests kommen vor Änderungen am Produktivsystem.</p></article>
+        <article class="proof-card"><span aria-hidden="true">02</span><h3>Systeme zusammendenken</h3><p>Linux, Windows, DNS, Routing, Firewall, Storage und Dienste werden nicht als isolierte Inseln betrachtet.</p></article>
+        <article class="proof-card"><span aria-hidden="true">03</span><h3>Monitoring mit Handlungswert</h3><p>Ein Alarm soll beantworten helfen: Was ist betroffen, seit wann und welcher sichere Prüfschritt folgt als Nächstes?</p></article>
+        <article class="proof-card"><span aria-hidden="true">04</span><h3>Dokumentieren & zurückrollen</h3><p>Änderungen brauchen Kontext, Prüfschritte und – wo sinnvoll – einen belastbaren Weg zurück.</p></article>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <div class="section-head"><p class="eyebrow">Case Studies</p><h2>Projekte, an denen ich lerne und arbeite.</h2><p class="section-copy">Vier Projekte aus meinem Alltag – von der eigenen Plattform bis zur Infrastruktur darunter. Ein Klick öffnet Details, Screenshots und Technik.</p></div>
+      <div class="project-stack">
+
+        <details class="project-acc" name="projekte" id="projekt-neacon">
+          <summary>
+            <span class="pa-num">01</span>
+            <span class="pa-head">
+              <span class="pa-tags">Python · FastAPI · PostgreSQL · SIEM</span>
+              <b>Neacon</b>
+              <small>Selbst gehostete Plattform für Monitoring, Fernwartung, Tickets und SIEM</small>
+            </span>
+            <span class="pa-status live">Aug. 2026 – heute</span>
+            <span class="pa-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="pa-body">
+            <div class="pa-gallery" data-gallery>
+              <button class="pa-main" type="button" data-lightbox><img src="assets/img/projects/neacon/01-neacon-dashboard-aktuelle-probleme.webp" alt="Neacon Dashboard mit aktuellen Problemen" loading="lazy" width="1800" height="1013"></button>
+              <p class="pa-caption">Dashboard – aktuelle Probleme</p>
+              <div class="pa-thumbs">
+                <button type="button" class="active" data-full="assets/img/projects/neacon/01-neacon-dashboard-aktuelle-probleme.webp" data-caption="Dashboard – aktuelle Probleme"><img src="assets/img/projects/neacon/01-neacon-dashboard-aktuelle-probleme-thumb.webp" alt="" loading="lazy"></button>
+                <button type="button" data-full="assets/img/projects/neacon/02-neacon-siem-live-zentrale.webp" data-caption="SIEM – Live-Zentrale"><img src="assets/img/projects/neacon/02-neacon-siem-live-zentrale-thumb.webp" alt="" loading="lazy"></button>
+                <button type="button" data-full="assets/img/projects/neacon/03-neacon-sicherheitslage.webp" data-caption="Sicherheitslage – CISA KEV, BSI/CERT-Bund, EUVD"><img src="assets/img/projects/neacon/03-neacon-sicherheitslage-thumb.webp" alt="" loading="lazy"></button>
+                <button type="button" data-full="assets/img/projects/neacon/04-neacon-sicherheitslage-schwachstelle.webp" data-caption="Sicherheitslage – Detail einer Schwachstelle"><img src="assets/img/projects/neacon/04-neacon-sicherheitslage-schwachstelle-thumb.webp" alt="" loading="lazy"></button>
+                <button type="button" data-full="assets/img/projects/neacon/05-neacon-agent-messwerte.webp" data-caption="Agent – Messwerte"><img src="assets/img/projects/neacon/05-neacon-agent-messwerte-thumb.webp" alt="" loading="lazy"></button>
+                <button type="button" data-full="assets/img/projects/neacon/06-neacon-agenten.webp" data-caption="Agenten-Übersicht"><img src="assets/img/projects/neacon/06-neacon-agenten-thumb.webp" alt="" loading="lazy"></button>
+                <button type="button" data-full="assets/img/projects/neacon/07-neacon-hosts.webp" data-caption="Hosts"><img src="assets/img/projects/neacon/07-neacon-hosts-thumb.webp" alt="" loading="lazy"></button>
+                <button type="button" data-full="assets/img/projects/neacon/08-neacon-dienste.webp" data-caption="Dienste"><img src="assets/img/projects/neacon/08-neacon-dienste-thumb.webp" alt="" loading="lazy"></button>
+                <button type="button" data-full="assets/img/projects/neacon/09-neacon-tickets.webp" data-caption="Ticketsystem"><img src="assets/img/projects/neacon/09-neacon-tickets-thumb.webp" alt="" loading="lazy"></button>
+                <button type="button" data-full="assets/img/projects/neacon/10-neacon-ticket.webp" data-caption="Ticket – Detailansicht"><img src="assets/img/projects/neacon/10-neacon-ticket-thumb.webp" alt="" loading="lazy"></button>
+                <button type="button" data-full="assets/img/projects/neacon/11-neacon-skriptkatalog.webp" data-caption="Skriptkatalog"><img src="assets/img/projects/neacon/11-neacon-skriptkatalog-thumb.webp" alt="" loading="lazy"></button>
+                <button type="button" data-full="assets/img/projects/neacon/12-neacon-software-und-updates.webp" data-caption="Software &amp; Updates"><img src="assets/img/projects/neacon/12-neacon-software-und-updates-thumb.webp" alt="" loading="lazy"></button>
+                <button type="button" data-full="assets/img/projects/neacon/13-neacon-desktop-app-siem.webp" data-caption="Desktop-App – SIEM"><img src="assets/img/projects/neacon/13-neacon-desktop-app-siem-thumb.webp" alt="" loading="lazy"></button>
+                <button type="button" data-full="assets/img/projects/neacon/14-neacon-desktop-app-sicherheitslage.webp" data-caption="Desktop-App – Sicherheitslage"><img src="assets/img/projects/neacon/14-neacon-desktop-app-sicherheitslage-thumb.webp" alt="" loading="lazy"></button>
+              </div>
+            </div>
+            <div class="pa-text">
+              <p class="pa-lead">Eine Plattform für IT-Überwachung, Fernwartung und Support – für Homelabs und kleine Unternehmen, die ihre Daten im eigenen Netz behalten wollen. Die Idee: Monitoring wie bei Zabbix, Tickets und Fernwartung wie bei NinjaOne – in einer Oberfläche und mit strikter Mandantentrennung.</p>
+              <h4>Was Neacon kann</h4>
+              <ul class="pa-list">
+                <li><b>Überwachung</b> von Servern, Clients und Netzwerkgeräten: Windows- und Linux-Agenten, SNMP (Switches, Drucker, USV), Schwellwerte, Abhängigkeiten und Problemliste mit Eskalation</li>
+                <li><b>Ticketsystem</b> mit Kundenportal und E-Mail-Eingang</li>
+                <li><b>Fernwartung</b> über MeshCentral – zeitlich begrenzte Sitzungen mit Protokoll</li>
+                <li><b>Sicherheitslage:</b> aktuelle Schwachstellen aus CISA KEV, BSI/CERT-Bund und EUVD, automatisch mit installierter Software abgeglichen</li>
+                <li><b>SIEM</b> mit Live-Zentrale: Ereignisse aus Windows, Linux und Syslog, Regeln gegen Brute-Force und Manipulation, Lagekarte in Echtzeit</li>
+                <li><b>Skriptbibliothek &amp; Agenten,</b> die sich selbst aktualisieren – nur mit signierten Paketen</li>
+              </ul>
+              <div class="pa-security"><b>Security by Design</b><p>Zwei-Faktor-Anmeldung, Ed25519-signierte Updates und Skriptaufträge, Audit-Log, Rollen und Rechte je Organisation.</p></div>
+              <div class="pa-facts">
+                <span><b>Stack</b>Python (FastAPI), PostgreSQL, Docker auf Proxmox, Windows-Dienst in C, Desktop-App für Windows</span>
+                <span><b>Qualität</b>rund 350 automatisierte Tests</span>
+                <span><b>Betrieb</b>seit mehreren Monaten im eigenen Einsatz</span>
+                <span><b>Rolle</b>Konzept, Anforderungen, Tests im Alltag und Betrieb</span>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <details class="project-acc" name="projekte" id="projekt-wiki">
+          <summary>
+            <span class="pa-num">02</span>
+            <span class="pa-head">
+              <span class="pa-tags">Node.js · TypeScript · Fastify · SQLite</span>
+              <b>Nolden.Tech Knowledge</b>
+              <small>Selbst gehostetes Wiki für IT-Dokumentation und Anleitungen</small>
+            </span>
+            <span class="pa-status">Okt. – Dez. 2026</span>
+            <span class="pa-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="pa-body">
+            <div class="pa-gallery" data-gallery>
+              <button class="pa-main" type="button" data-lightbox><img src="assets/img/projects/wiki/01-startseite.webp" alt="Nolden.Tech Knowledge Startseite" loading="lazy" width="1800" height="1125"></button>
+              <p class="pa-caption">Startseite</p>
+              <div class="pa-thumbs">
+                <button type="button" class="active" data-full="assets/img/projects/wiki/01-startseite.webp" data-caption="Startseite"><img src="assets/img/projects/wiki/01-startseite-thumb.webp" alt="" loading="lazy"></button>
+                <button type="button" data-full="assets/img/projects/wiki/02-gastansicht.webp" data-caption="Gastansicht – nur freigegebene Artikel"><img src="assets/img/projects/wiki/02-gastansicht-thumb.webp" alt="" loading="lazy"></button>
+                <button type="button" data-full="assets/img/projects/wiki/03-diagnosebaum.webp" data-caption="Diagnosebaum"><img src="assets/img/projects/wiki/03-diagnosebaum-thumb.webp" alt="" loading="lazy"></button>
+                <button type="button" data-full="assets/img/projects/wiki/04-editor-vorschau.webp" data-caption="Markdown-Editor mit Vorschau"><img src="assets/img/projects/wiki/04-editor-vorschau-thumb.webp" alt="" loading="lazy"></button>
+                <button type="button" data-full="assets/img/projects/wiki/05-zwei-faktor-anmeldung.webp" data-caption="Zwei-Faktor-Anmeldung (TOTP)"><img src="assets/img/projects/wiki/05-zwei-faktor-anmeldung-thumb.webp" alt="" loading="lazy"></button>
+                <button type="button" data-full="assets/img/projects/wiki/06-oeffentliche-freigaben.webp" data-caption="Öffentliche Freigaben"><img src="assets/img/projects/wiki/06-oeffentliche-freigaben-thumb.webp" alt="" loading="lazy"></button>
+                <button type="button" data-full="assets/img/projects/wiki/07-medien.webp" data-caption="Medienverwaltung"><img src="assets/img/projects/wiki/07-medien-thumb.webp" alt="" loading="lazy"></button>
+              </div>
+            </div>
+            <div class="pa-text">
+              <p class="pa-lead">Ein schlankes, sicheres Wiki als Alternative zu Wiki.js – im eigenen Design und komplett im eigenen Netz. Ein Ort für alles, was stetig wächst: öffentliche Anleitungen für Besucher meines Blogs und interne Dokumentation, die nur ich oder freigegebene Personen sehen.</p>
+              <h4>Was das Wiki kann</h4>
+              <ul class="pa-list">
+                <li><b>Bereiche mit Rechten</b> pro Benutzer (lesen/schreiben) und Rollen für Leser, Editoren und Admins</li>
+                <li><b>Markdown-Editor</b> mit Vorschau, Versionsverlauf und Entwürfen</li>
+                <li><b>Medien per Drag &amp; Drop</b> – Bilder, SVG-Diagramme und Videos; SVGs werden beim Upload bereinigt</li>
+                <li><b>Öffentliche Freigabe</b> einzelner Artikel – Gäste sehen nur die ausdrücklich freigegebene Version</li>
+                <li><b>Papierkorb,</b> Aufräumen ganzer Bereiche, Sammelfreigaben und Markdown-Import</li>
+              </ul>
+              <div class="pa-security"><b>Security by Design</b><p>TOTP mit Einmal-Codes, Passwörter mit Argon2id, verschlüsselte MFA-Geheimnisse, Bestätigung kritischer Aktionen per Code, Schutz gegen Passwort-Raten, Audit-Log – und bewusst kein Passwort-Reset über das Internet. Keine externen Dienste, CDNs oder Tracker.</p></div>
+              <div class="pa-facts">
+                <span><b>Stack</b>Node.js/TypeScript (Fastify), SQLite, CodeMirror; Linux-Dienst hinter Reverse Proxy</span>
+                <span><b>Qualität</b>automatisierte Tests für Rechte, Medien und Struktur</span>
+                <span><b>Inhalt</b>über 100 Anleitungen, Diagnosebäume, Fehlercode-Referenzen und Vorlagen – von Netzwerk und Firewall über Microsoft 365 bis Homelab</span>
+                <span><b>Rolle</b>Konzept, Anforderungen, Inhalte und Betrieb</span>
+              </div>
+              <a class="btn primary pa-link" href="/wiki/">Wiki öffnen →</a>
+            </div>
+          </div>
+        </details>
+
+        <details class="project-acc" name="projekte" id="projekt-homelab">
+          <summary>
+            <span class="pa-num">03</span>
+            <span class="pa-head">
+              <span class="pa-tags">Proxmox VE · PBS · pfSense · Smart Home · 3-2-1-1-0</span>
+              <b>Homelab als reale Betriebsumgebung</b>
+              <small>Eigene Hardware im Haus – das Fundament, auf dem alle anderen Projekte laufen</small>
+            </span>
+            <span class="pa-status live">Apr. 2020 – heute</span>
+            <span class="pa-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="pa-body">
+            <div class="pa-gallery">
+              <button class="pa-main" type="button" data-lightbox><img src="assets/img/projects/homelab/homelab-architektur.svg" alt="Schema des Homelabs: Firewall, getrennte Netze für Server, Clients, IoT und Lab, Proxmox mit Diensten, eigener Backup-Server und Offsite-Platten" loading="lazy" width="1600" height="900"></button>
+              <p class="pa-caption">Schematischer Aufbau – Netze, Proxmox, Backup</p>
+            </div>
+            <div class="pa-text">
+              <p class="pa-lead">Ein physischer Server im Haus mit Proxmox VE, darauf rund ein Dutzend Container und virtuelle Maschinen – von Firewall und DNS über Monitoring bis zu Cloud, Medien und Experimenten. Neacon, das Wiki und meine Webdienste laufen hier im Alltag. Fehler haben also echte Folgen, und genau das macht es zur Betriebsumgebung statt zur Spielwiese.</p>
+              <h4>Was dazugehört</h4>
+              <ul class="pa-list">
+                <li><b>Proxmox VE</b> mit LXC für Dienste und VMs, wo nötig – nach Rolle getaggt und nach einheitlichem Schema benannt</li>
+                <li><b>Getrennte Netze</b> für Server, Clients, IoT und ein eigenes Lab-Netz für Testmaschinen, die oft kommen und gehen – kein Single Point of Failure, auf den ein Angreifer hofft</li>
+                <li><b>Smart Home</b> voll automatisiert: Heizung, Licht und Fenstersteuerung</li>
+                <li><b>Kamerasystem,</b> das bei Abwesenheit Bewegungen automatisch meldet</li>
+                <li><b>Workstation &amp; Notebook</b> als Arbeitsgeräte für Projekte und Freizeit</li>
+                <li><b>Monitoring</b> mit Zabbix und Neacon: Checks, Priorisierung statt Alarmflut, Runbooks für wiederholbare Diagnose</li>
+                <li><b>Lokale KI-Modelle, Dokumentenarchiv und Game-Server</b> als Dienste für den Alltag</li>
+              </ul>
+              <div class="pa-security"><b>Backup nach 3-2-1-1-0</b><p>Ein eigener Proxmox Backup Server neben dem Hypervisor sichert regelmäßig alles. Wechselplatten tausche ich von Hand und lagere sie an einem anderen Ort – drei Kopien, zwei Medien, eine außer Haus, eine offline, null Fehler bei der Prüfung.</p></div>
+              <div class="pa-facts">
+                <span><b>Plattform</b>Proxmox VE, Proxmox Backup Server, LXC &amp; VMs</span>
+                <span><b>Netz</b>pfSense, getrennte Segmente, DNS-Filter</span>
+                <span><b>Betrieb</b>Zabbix &amp; Neacon, geplante Backups, Wartung mit Snapshot und Rückweg</span>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <details class="project-acc" name="projekte" id="projekt-cloud">
+          <summary>
+            <span class="pa-num">04</span>
+            <span class="pa-head">
+              <span class="pa-tags">Nextcloud · Nginx Proxy Manager · PMG · Pi-hole · TLS</span>
+              <b>Private Cloud &amp; Webdienste</b>
+              <small>Eigene Dienste von überall erreichbar – geschützt durch mehrere Mauern statt eines Zauns</small>
+            </span>
+            <span class="pa-status live">Juli 2022 – heute</span>
+            <span class="pa-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="pa-body">
+            <div class="pa-gallery">
+              <button class="pa-main" type="button" data-lightbox><img src="assets/img/projects/cloud/private-cloud-ablauf.svg" alt="Schutzschichten der Webdienste: pfSense, Nginx Proxy Manager, Dienste; daneben Mail-Gateway, Pi-hole und intern bleibende Dienste" loading="lazy" width="1600" height="900"></button>
+              <p class="pa-caption">Mehrere Mauern – vom Aufruf bis zum Dienst</p>
+            </div>
+            <div class="pa-text">
+              <p class="pa-lead">Die Private Cloud baut auf dem Homelab auf. Statt einzelne Dienste ins Netz zu stellen, durchläuft jeder Zugriff mehrere Schutzschichten – warum nur ein Zaun, wenn man mehrere Mauern haben kann?</p>
+              <h4>Dienste</h4>
+              <ul class="pa-list">
+                <li><b>Nextcloud</b> als zentrale Cloud – Dateien, Office und Telefonie in einer Oberfläche</li>
+                <li><b>Website, Blog und Wiki</b> – diese Seite und meine Wissensdatenbank, das Wiki zusätzlich redundant mit regelmäßigem Abgleich</li>
+                <li><b>Jellyfin</b> für Filme und Serien – von überall erreichbar</li>
+              </ul>
+              <h4>Schutzschichten</h4>
+              <ul class="pa-list">
+                <li><b>pfSense</b> filtert den Datenverkehr und schützt das Netzwerk</li>
+                <li><b>Nginx Proxy Manager</b> als einziger Eingang für Webdienste – mit TLS-Zertifikaten pro Dienst</li>
+                <li><b>Proxmox Mail Gateway</b> prüft den Mailverkehr, bevor er das Postfach erreicht</li>
+                <li><b>Pi-hole</b> filtert und überwacht DNS im Heimnetz</li>
+              </ul>
+              <div class="pa-security"><b>Intern bleibt intern</b><p>Verwaltung, Monitoring und sicherheitskritische Dienste sind von außen nicht erreichbar. Veröffentlicht wird nur, was wirklich nach außen muss.</p></div>
+              <div class="pa-facts">
+                <span><b>Bausteine</b>pfSense, Nginx Proxy Manager, Proxmox Mail Gateway, Pi-hole</span>
+                <span><b>Dienste</b>Nextcloud, Website &amp; Blog, Wiki, Jellyfin, Mail</span>
+                <span><b>Betrieb</b>Monitoring, Backup nach 3-2-1-1-0, geplante Updates</span>
+              </div>
+            </div>
+          </div>
+        </details>
+
+      </div>
+    </section>
+
+    <section id="skills" class="section skills-section">
+      <div class="section-head"><p class="eyebrow">Skill Matrix</p><h2>Kompetenzen mit Kontext.</h2><p class="section-copy">Keine erfundenen Prozentbalken – sondern Themen, mit denen ich praktisch arbeite.</p></div>
+      <div class="skill-matrix">
+        <div class="skill-orb"><b>Linux</b><span>Shell, Dienste, Logs, Rechte</span></div>
+        <div class="skill-orb"><b>Proxmox</b><span>VMs, LXC, Storage, Backup</span></div>
+        <div class="skill-orb"><b>Netzwerk</b><span>DNS, Routing, Firewall, VLAN</span></div>
+        <div class="skill-orb"><b>Monitoring</b><span>Zabbix, Checks, Alertlogik</span></div>
+        <div class="skill-orb"><b>Windows</b><span>Server, AD, GPO, Clients</span></div>
+        <div class="skill-orb"><b>Automation</b><span>PowerShell, Bash, kleine Tools</span></div>
+      </div>
+    </section>
+
+    <section id="knowledge" class="section compact-section">
+      <div class="section-head">
+        <p class="eyebrow">Wissensdatenbank & Werkzeugkasten</p>
+        <h2>Notizen, Guides und Admin-Tools.</h2>
+        <p class="section-copy">Die Inhalte sind als Lern- und Praxisreferenz gedacht. Vor produktiven Änderungen prüfe ich Version, Umgebung, Herstellerdokumentation und Rollback.</p>
+      </div>
+
+      <a class="mega-accordion knowledge-link" href="/wiki/">
+        <span>
+          <b>Guides &amp; Dokumentation</b>
+          <small>Schritt-für-Schritt-Anleitungen zu Server, Netzwerk und Linux – durchsuchbar im Wiki</small>
+        </span>
+        <em>Wiki öffnen →</em>
+      </a>
+      
+      <details class="mega-accordion" id="tools">
+        <summary><span><b>Admin-Werkzeuge</b><small>interaktive Helfer plus kuratierte Herstellerlinks</small></span><em id="tool-count">0 Einträge</em></summary>
+        <div class="accordion-body">
+          <div class="tool-tabs" role="tablist" aria-label="Admin-Werkzeuge">
+            <button class="filter-chip active" type="button" role="tab" aria-selected="true" data-tool-tab="interactive">Interaktive Tools</button>
+            <button class="filter-chip" type="button" role="tab" aria-selected="false" data-tool-tab="downloads">Werkzeug-Sammlung</button>
+          </div>
+          <div id="interactive-tools" class="interactive-tools"></div>
+          <div id="tool-grid" class="resource-grid compact-grid" hidden></div>
+        </div>
+      </details>
+
+      <details class="mega-accordion" id="certificates">
+        <summary><span><b>Zertifikate & Nachweise</b><small>ausgewählte, öffentlich geeignete Nachweise</small></span><em id="cert-count">0 Einträge</em></summary>
+        <div class="accordion-body">
+          <div class="privacy-note"><strong>Datenschutz:</strong> Schul- und Abschlusszeugnisse mit zusätzlichen personenbezogenen Angaben veröffentliche ich nicht als frei abrufbare Datei. Ausgewählte fachliche Zertifikate sind direkt verlinkt.</div>
+          <div id="cert-grid" class="resource-grid compact-grid"></div>
+        </div>
+      </details>
+    </section>
+
+    <section id="timeline" class="section timeline-section">
+      <div class="section-head"><p class="eyebrow">Werdegang</p><h2>Erfahrung, die sich heute ergänzt.</h2></div>
+      <ol class="timeline">
+        <li><time>2009–2013</time><strong>Struktur & Verantwortung</strong><p>Bundeswehr – ein Umfeld, in dem Verlässlichkeit, klare Abläufe und Verantwortung zählen.</p></li>
+        <li><time>2013–2017</time><strong>Sicherheit & Kontrolle</strong><p>Werk- und Objektschutz – aufmerksam arbeiten, sauber dokumentieren und in Störungen ruhig bleiben.</p></li>
+        <li><time>2018–2024</time><strong>Industrie & HSE</strong><p>Produktion und HSE-nahe Aufgaben – Prozesse, Technik und sicherheitsbewusstes Arbeiten im laufenden Betrieb.</p></li>
+        <li><time>2024–2026</time><strong>Fachinformatiker Systemintegration</strong><p>Umschulung und Abschluss – Netzwerke, Server, Linux/Windows, Virtualisierung, IT-Sicherheit und Projektarbeit.</p></li>
+        <li><time>seit 2026</time><strong>IT Operations, Support & Automatisierung</strong><p>Fehleranalyse, Support, Infrastruktur und technische Abläufe sind heute mein beruflicher Schwerpunkt.</p></li>
+      </ol>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div>
+        <p class="eyebrow">Kontakt</p>
+        <h2>Lust auf Technik, Projekte oder fachlichen Austausch?</h2>
+        <p>Ich freue mich über sinnvolle IT-Projekte, fachlichen Austausch und Kontakte rund um Systemintegration, Infrastruktur und Automatisierung.</p>
+      </div>
+      <div class="social-grid">
+        <a class="social-card magnetic" href="mailto:info@nolden.tech"><span aria-hidden="true">✉</span><b>E-Mail</b><small>info@nolden.tech</small></a>
+        <a class="social-card magnetic" href="https://www.linkedin.com/in/dennis-nolden/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">in</span><b>LinkedIn</b><small>Profil & Fachbeiträge</small></a>
+        <a class="social-card magnetic" href="https://github.com/PixlePen" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">{ }</span><b>GitHub</b><small>Code & Experimente</small></a>
+        <a class="social-card magnetic" href="blog/"><span aria-hidden="true">#</span><b>Nolden.Tech Blog</b><small>Praxis, Technik & Admin-Alltag</small></a>
+      </div>
+    </section>
+  </main>
+
+  <div id="content-modal" class="content-modal" hidden aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal aria-hidden="true"></div>
+    <section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
+      <div class="modal-head">
+        <p class="eyebrow" id="modal-kicker">Wissensdatenbank</p>
+        <button class="modal-close" type="button" data-close-modal>Schließen <span aria-hidden="true">×</span></button>
+      </div>
+      <h2 id="modal-title">Guide</h2>
+      <div id="modal-body" class="modal-body"></div>
+    </section>
+  </div>
+
+  <div id="project-lightbox" class="project-lightbox" hidden>
+    <button class="modal-close" type="button" data-close-lightbox>Schließen <span aria-hidden="true">×</span></button>
+    <figure><img alt=""><figcaption></figcaption></figure>
+  </div>
+
+  <footer class="site-footer">
+    <span>© 2026 Dennis Nolden / Nolden.Tech</span>
+    <span><a href="impressum/impressum.html">Impressum</a> · <a href="datenschutz/index.html">Datenschutz</a> · <a href="blog/index.html">Blog</a></span>
+  </footer>
+
+  <noscript><div class="noscript">Für die interaktive Wissensdatenbank und die Admin-Tools wird JavaScript benötigt. Die übrige Website bleibt lesbar.</div></noscript>
+  <script src="portfolio-data.js" defer></script>
+  <script src="script.js" defer></script>
+  <script src="projects.js" defer></script>
+  <script src="admin-tools.js" defer></script>
+</body>
+</html>
